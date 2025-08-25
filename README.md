@@ -1,0 +1,1 @@
+# typesense-management-dashboard
